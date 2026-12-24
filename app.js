@@ -1,7 +1,7 @@
 // Edit names and levels here
 const PEOPLE = {
-  nayan:   { name: ''},
-  pradnya: { name: ''}
+  nayan:   { name: '😶'},
+  pradnya: { name: '😶‍🌫️'}
 };
 const screen = document.getElementById('screen');
 // With sync on, you can tick only your own tasks
