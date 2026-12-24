@@ -75,6 +75,25 @@ nayan: {
     'Monitoring|monitoring.html', 'MLlib|ml-guide.html']]
 }};
 
+// Video for each problem (NeetCode on YouTube): 'problem': 'video id'
+const VIDEOS = {
+  'two-sum': 'KLlXCFG5TnA',
+  'add-two-numbers': 'wgFPrzTjm7s',
+  'palindrome-number': 'yubRKwixN-U',
+  'valid-palindrome': 'jJXJ16kPFWg',
+  'contains-duplicate': '3OamzN90kPg',
+  'move-zeroes': 'aayNRwUN3Do',
+  'valid-anagram': '9UtInBqnCgA',
+  'best-time-to-buy-and-sell-stock': '1pkOgXD63yU',
+  'valid-parentheses': 'WTzjTskDFMg',
+  'binary-search': 's4DPM8ct1pI',
+  'reverse-linked-list': 'G0_I-ZF0S38',
+  'merge-two-sorted-lists': 'XIdigk956u0',
+  'plus-one': 'jIaA8boiG1s',
+  'majority-element': '7pnhv842keE',
+  'climbing-stairs': 'Y0lT9Fck7qI',
+};
+
 // Builds the task list for one person on one date
 function tasksFor(id, date) {
   const p = PLAN[id];
