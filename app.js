@@ -1,7 +1,7 @@
 // Edit names and levels here
 const PEOPLE = {
-  nayan:   { name: '',   level: 'Intermediate' },
-  pradnya: { name: '', level: 'Beginner' }
+  nayan:   { name: ''},
+  pradnya: { name: ''}
 };
 const screen = document.getElementById('screen');
 // With sync on, you can tick only your own tasks
@@ -12,7 +12,7 @@ function home() {
   const date = now.toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' });
   const time = now.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true });
   const cards = Object.entries(PEOPLE).map(([id, p]) =>
-    `<a class="card" href="#/${id}">${p.name}<div class="dim">${p.level}</div></a>`).join('');
+    `<a class="card" href="#/${id}">${p.name}</a>`).join('');
   screen.innerHTML = `<div class="center"><h1>${date}</h1><p class="dim">${time}</p>
     <div class="people">${cards}</div></div>`;
 }
