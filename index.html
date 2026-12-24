@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f0f10">
+  <title>Study Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <nav>
+    <button onclick="history.back()" aria-label="Back">◁</button>
+    <button onclick="history.forward()" aria-label="Forward">▷</button>
+    <button id="auth" hidden>Sign in</button>
+  </nav>
+  <main id="screen"></main>
+  <script src="config.js"></script>
+  <script src="plan.js"></script>
+  <script src="solutions.js"></script>
+  <script src="app.js"></script>
+  <script type="module" src="sync.js"></script>
+  <script>if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
