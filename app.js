@@ -1,7 +1,7 @@
 // Edit names and levels here
 const PEOPLE = {
-  nayan:   { name: '😶'},
-  pradnya: { name: '😶‍🌫️'}
+  nayan:   { name: '😶' },
+  pradnya: { name: '😶‍🌫️' }
 };
 const screen = document.getElementById('screen');
 // With sync on, you can tick only your own tasks
@@ -78,6 +78,7 @@ function problem(slug) {
   const name = slug.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' ');
   screen.innerHTML = `<h2>${name}</h2><p class="dim">Time: ${time}. Try it yourself first.</p>
     <a class="box open" href="https://leetcode.com/problems/${slug}/" target="_blank" rel="noopener">Open problem ↗</a>
+    ${VIDEOS[slug] ? `<a class="box open" href="https://www.youtube.com/watch?v=${VIDEOS[slug]}" target="_blank" rel="noopener">Watch video ↗</a>` : ''}
     <details class="box"><summary>Python solution</summary><pre></pre></details>`;
   screen.querySelector('pre').textContent = code;
 }
